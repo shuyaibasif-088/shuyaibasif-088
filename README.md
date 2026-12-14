@@ -17,6 +17,6 @@ Software Engineering undergraduate at **Daffodil International University (DIU)*
 - Building a cleaner, more consistent portfolio of documented repositories and practical projects.
 
 ### 📫 Connect With Me
-- **LinkedIn:** *(https://www.linkedin.com/in/shuyaib-asif/)*
-- **Facebook:** *(https://www.facebook.com/shuyaib.al.hasan.asif)*
+- **LinkedIn:** *https://www.linkedin.com/in/shuyaib-asif/*
+- **Facebook:** *https://www.facebook.com/shuyaib.al.hasan.asif*
 - **Location:** Dhaka, Bangladesh
